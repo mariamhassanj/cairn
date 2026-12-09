@@ -1,0 +1,17 @@
+{
+  "root": true,
+  "env": { "browser": true, "es2021": true },
+  "parserOptions": { "ecmaVersion": 2021, "sourceType": "script" },
+  "globals": { "Papa": "readonly", "XLSX": "readonly" },
+  "rules": {
+    "no-undef": "error",
+    "no-unused-vars": ["warn", { "args": "none" }],
+    "no-dupe-keys": "error",
+    "no-func-assign": "error",
+    "no-redeclare": "error",
+    "no-unreachable": "error",
+    "no-dupe-args": "error",
+    "no-dupe-else-if": "error",
+    "no-duplicate-case": "error"
+  }
+}

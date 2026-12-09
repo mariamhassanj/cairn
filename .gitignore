@@ -1,0 +1,28 @@
+# dependencies and generated files
+node_modules/
+build/
+dist/
+
+# never commit ledger data: exports, backups, imports
+*.csv
+*.xlsx
+*.xls
+*.json.gz
+backups/
+exports/
+data/
+cairn-backup*.json
+ledger*.json
+
+# keep the project's own JSON
+!package.json
+!package-lock.json
+!.eslintrc.json
+
+# local / editor
+.env
+.env.*
+.DS_Store
+*.log
+.vscode/
+.idea/

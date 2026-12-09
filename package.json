@@ -1,0 +1,18 @@
+{
+  "name": "cairn-outreach-ledger",
+  "version": "67.0.0",
+  "private": true,
+  "description": "Cairn: a cold-outreach contact ledger that runs as a Claude artifact.",
+  "scripts": {
+    "lint": "node scripts/extract-script.js && eslint --no-eslintrc -c .eslintrc.json build/app.js",
+    "test": "node tests/run-all.js",
+    "preview": "node scripts/make-local-preview.js",
+    "docs": "node scripts/export-docs.js"
+  },
+  "devDependencies": {
+    "eslint": "^8.57.0",
+    "jsdom": "^24.0.0",
+    "papaparse": "5.4.1",
+    "xlsx": "0.18.5"
+  }
+}
